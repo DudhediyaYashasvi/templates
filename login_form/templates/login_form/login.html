@@ -1,26 +1,23 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Login Page</title>
+    <title>Login</title>
 </head>
 <body>
 
-<h1>Login Page</h1>
+<h2>Login Page</h2>
 
-<hr>
+<form method="POST" action="{% url 'login' %}">
+    {% csrf_token %}
 
-<form>
     <label>Username:</label><br>
     <input type="text" name="username"><br><br>
 
     <label>Password:</label><br>
     <input type="password" name="password"><br><br>
 
-    <input type="submit" value="Login">
+    <button type="submit">Login</button>
 </form>
-
-<br>
-<a href="home.html">Back to Home</a>
 
 </body>
 </html>

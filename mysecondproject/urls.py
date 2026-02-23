@@ -17,13 +17,18 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import path
 from app1.views import*
+from register.views import*
+from login_form.views import*
+from contact.views import*
+from about.views import*
+
 
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('login/', login_view, name='login'),
-    path('Resume_prac/', resume_view, name='resume'),
     path('home/', home_view, name='home'),
     path('register/', register_view, name='register'),
     path('contact/', contact_view, name='contact'),
     path('about/', about_view, name='about'),
+
 ]
